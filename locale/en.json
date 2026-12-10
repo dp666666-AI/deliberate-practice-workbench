@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Deliberate practice workbench",
+    "description": "Turn a prompt into a practice coach: chat with it, archive each session, and keep every practice on this machine.",
+    "detail": "docs/DETAIL.md"
+  }
+}

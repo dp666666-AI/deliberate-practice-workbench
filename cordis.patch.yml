@@ -1,0 +1,4 @@
+- insert:
+    - id: agent-workbench
+      name: '@local/agent-workbench'
+      config: {}
